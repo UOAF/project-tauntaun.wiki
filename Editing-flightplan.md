@@ -1,4 +1,4 @@
-Only flight leads and commanders can edit the flightplan!
+**Only flight leads and commanders can edit the flightplan!**
 
 ## Adding new waypoint
 Click on the rectangular middle marker to add a new waypoint.  
