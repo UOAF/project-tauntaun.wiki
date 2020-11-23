@@ -1,9 +1,11 @@
 Only flight leads and commanders can edit the flightplan!
 
 ## Adding new waypoint
-Click on the rectangular middle marker to add a new waypoint.
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_009.jpg)
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_010.jpg)
+Click on the rectangular middle marker to add a new waypoint.  
+
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_009.jpg)  
+
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_010.jpg)  
 
 ## Moving a waypoint
 Simply drag and move.
