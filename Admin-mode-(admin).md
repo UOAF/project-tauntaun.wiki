@@ -11,4 +11,4 @@
 * [Load mission](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin))
 * [Save mission](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin))
 * Show all groups
-* Commander mode [Experimental]
+* [Commander mode](https://github.com/UOAF/project-tauntaun/wiki/Commander-mode-(admin)-%5BExperimental%5D)
