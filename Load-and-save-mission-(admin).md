@@ -1,4 +1,4 @@
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.png)
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.jpg)
 
 First you need to be in admin mode, see: [Admin mode (admin)](https://github.com/UOAF/project-tauntaun/wiki/Admin-mode-(admin)).   
    
