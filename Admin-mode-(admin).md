@@ -5,7 +5,7 @@
 2. Enter the admin password (default: 1234).
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_014.jpg)
 
-## New options
+## New options, admin menubar
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.jpg)
 
 * Load mission
