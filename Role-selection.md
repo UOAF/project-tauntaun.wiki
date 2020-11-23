@@ -18,5 +18,5 @@
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_005.jpg) 
 
 5. Click a unit to slot in.   
-Flight leaders can edit waypoints and save the loadout for the entire flight, others can only edit there own loadout.
+Flight leaders can [edit the flightplan](https://github.com/UOAF/project-tauntaun/wiki/Editing-flightplan) and save the loadout for the entire flight, others can only edit there own loadout.
 
