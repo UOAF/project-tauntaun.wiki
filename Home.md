@@ -8,4 +8,4 @@ If you are an admin first see [Load and save mission (admin)](https://github.com
 
 If you are a pilot first see [Role selection](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).
 
-**Important: No units are visible unit a [coalition is selected](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).**  
+**Important!** No units are visible unit a [coalition is selected](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).
