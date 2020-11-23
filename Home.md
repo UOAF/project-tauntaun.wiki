@@ -4,6 +4,6 @@ Installation guide can be found in [README.md](https://github.com/UOAF/project-t
 
 The wiki describes how to use Tauntaun, pages can be found on the right.
 
-If you are an admin first see, [Load and save mission (admin)](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin) ).
+If you are an admin first see [Load and save mission (admin)](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin) ).
 
-If you are a pilot first see, [Role selection](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).
+If you are a pilot first see [Role selection](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).
