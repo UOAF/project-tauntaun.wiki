@@ -1,12 +1,12 @@
 ## How to enter admin mode
 1. Right the start menu in the top left corner.
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_001.png)
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_001.jpg)
 
 2. Enter the admin password (default: 1234).
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_014.png)
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_014.jpg)
 
 ## New options
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.png)
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.jpg)
 
 * Load mission
 * Save mission
