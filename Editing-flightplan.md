@@ -14,6 +14,7 @@ Simply drag and move.
 
 ## Editing a waypoint.
 Click on the waypoint to edit it.  
+
 **ft checkbox**: Untick to use metric.  
 
 **baro checkbox**: Untick to use AGL.  
