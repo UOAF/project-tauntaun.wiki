@@ -1,1 +1,1 @@
-![](images/screenshot.png)
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/screenshot.png)
