@@ -1,5 +1,5 @@
 ## How to enter admin mode
-1. Right the start menu in the top left corner.
+1. Right click the start menu in the top left corner.
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_001.jpg)
 
 2. Enter the admin password (default: 1234).
