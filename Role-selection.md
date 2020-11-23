@@ -15,7 +15,7 @@
 4. Enter your name then press the "Set name button".
 5. Select you your flight.
 
-![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_004.jpg) 
+![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_005.jpg) 
 
 5. Click a unit to slot in.   
 Flight leaders can edit waypoints and save the loadout for the entire flight, others can only edit there own loadout.
