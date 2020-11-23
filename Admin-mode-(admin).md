@@ -8,7 +8,7 @@
 ## New options, admin menubar
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_015.jpg)
 
-* Load mission
-* Save mission
+* [Load mission](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin))
+* [Save mission](https://github.com/UOAF/project-tauntaun/wiki/Load-and-save-mission-(admin))
 * Show all groups
 * Commander mode [Experimental]
