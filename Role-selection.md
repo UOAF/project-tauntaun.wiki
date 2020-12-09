@@ -18,5 +18,5 @@
 ![](https://github.com/UOAF/project-tauntaun/blob/master/images/image_005.jpg) 
 
 5. Click a unit to slot in.   
-Flight leaders can [edit the flightplan](https://github.com/UOAF/project-tauntaun/wiki/Editing-flightplan) and [save the loadout](https://github.com/UOAF/project-tauntaun/wiki/Edit-loadout) for the entire flight, others can only [edit there own loadout](https://github.com/UOAF/project-tauntaun/wiki/Edit-loadout).
+Flight leaders can [edit the flightplan](https://github.com/UOAF/project-tauntaun/wiki/Editing-flightplan) and [save the loadout](https://github.com/UOAF/project-tauntaun/wiki/Edit-loadout) for the entire flight, others can only [edit their own loadout](https://github.com/UOAF/project-tauntaun/wiki/Edit-loadout).
 
