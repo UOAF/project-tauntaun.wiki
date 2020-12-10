@@ -1,5 +1,7 @@
 Welcome to the project-tauntaun wiki!
 
+_Note: The wiki is a bit outdated!_
+
 Installation guide can be found in [README.md](https://github.com/UOAF/project-tauntaun/blob/master/README.md)   
 
 The wiki describes how to use Tauntaun, pages can be found on the right.
