@@ -9,4 +9,6 @@ Example: C:\Users\<User>\Saved Games\DCS\Missions.
 If no DCS folder is found the installation folder will be used.
 The files shown are on the server not the client (no upload/download is possible).
 
+Save As: Mission will be save under a new name. Example "test.miz".
+
 _Note: Both can be pretty slow so you might have to wait up to ~10 seconds depending on the size of the mission._  
