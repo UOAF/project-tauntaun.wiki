@@ -6,7 +6,7 @@ Loading and saving mission can be accessed through the admin menu. Tauntaun will
    
 Example: C:\Users\<User>\Saved Games\DCS\Missions.  
    
-If no DCS folder is found the installation folder will be used. Tauntaun will load or save the tauntaun.miz file. If you want to load your own mission copy it then rename the copy to tauntaun.miz.  
+If no DCS folder is found the installation folder will be used.
+The files shown are on the server not the client (no upload/download is possible).
 
 _Note: Both can be pretty slow so you might have to wait up to ~10 seconds depending on the size of the mission._  
-_Note: Pydcs was not designed to load missions, problems can occur, best practice is to keep a save of the original mission._
