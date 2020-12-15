@@ -1,4 +1,3 @@
-#### Configuration
 Configuration can be found at
 ```
 Windows: C:/<User>/AppData/Roaming/tauntaun_live_editor/config.json
