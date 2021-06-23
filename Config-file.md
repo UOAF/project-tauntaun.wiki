@@ -16,7 +16,7 @@ Example:
 {"map_token": "pk.eyJ1IjoiYmFzdGlhblahblahblahblahvNxDWpg", "admin_password": "b83c58blahblahblahblahblah0ac6c", "autosave": true, "default_coalition": "blue", "default_mission": "liberation_nextturn", "missions_directory": "C:\\Users\\User\\Saved Games\\DCS World\\Missions"}
 `
 
-**Important**
+**Important**    
 **Don't ever use websites to create SHA for your passwords!**
 
 Windows 10:
