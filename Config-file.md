@@ -10,3 +10,18 @@ MacOs: ~/Library/Application Support/tauntaun_live_editor/config.json
 **autosave**: "true"/"false", if enabled Tauntaun will save the mission every 15s.  
 **default_coalition**: "red"/"blue"/""  
 **default_mission**: ""/"<mission_name>", if not empty the mission will be loaded instead of the default one. Example "mission1"
+
+Example:
+`
+{"map_token": "pk.eyJ1IjoiYmFzdGlhblahblahblahblahvNxDWpg", "admin_password": "b83c58blahblahblahblahblah0ac6c", "autosave": true, "default_coalition": "blue", "default_mission": "liberation_nextturn", "missions_directory": "C:\\Users\\User\\Saved Games\\DCS World\\Missions"}
+`
+
+**Important**
+**Don't ever use websites to create SHA for your passwords!**
+
+Windows 10:
+1. Create a file containing only your password, no newline, let's call it mypassword.txt
+2. Open the terminal
+3. Use: "certutil -hashfile mypassword.txt SHA256"
+
+Tip by richionizor
