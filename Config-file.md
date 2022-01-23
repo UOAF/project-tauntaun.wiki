@@ -10,7 +10,7 @@ MacOs: ~/Library/Application Support/tauntaun_live_editor/config.json
 **autosave**: "true"/"false", if enabled Tauntaun will save the mission every 15s.  
 **default_coalition**: "red"/"blue"/""  
 **default_mission**: ""/"<mission_name>", if not empty the mission will be loaded instead of the default one. Example "mission1"  
-**port**: number not string (8080 instead of "8080"), server will listen on this port default is 8080, Note: the client fetches the port from the URL so it needs to be written out e.g. "localhost:8080" if no port is set in the url the client will fall back to port 80
+**port**: number not string (8080 instead of "8080"), server will listen on this port default is 8080, Note: the client fetches the port from the browser URL so it needs to be written out e.g. "localhost:8080" if no port is set in the url the client will fall back to port 80
 
 Example:
 `
