@@ -12,3 +12,6 @@ If you are a pilot first see [Role selection](https://github.com/UOAF/project-ta
 **Important!** No units are visible unit a [coalition is selected](https://github.com/UOAF/project-tauntaun/wiki/Role-selection ).
 
 _Note: Tauntaun version is displayed in the left-middle bottom of the screen._
+
+Please see the [Development](Development.md) page for instructions on how to develop, build, and test.
+
