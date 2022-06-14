@@ -13,5 +13,5 @@ If you are a pilot first see [Role selection](https://github.com/UOAF/project-ta
 
 _Note: Tauntaun version is displayed in the left-middle bottom of the screen._
 
-Please see the [Development](Development.md) page for instructions on how to develop, build, and test.
+Please see the [Development](Development) page for instructions on how to develop, build, and test.
 
